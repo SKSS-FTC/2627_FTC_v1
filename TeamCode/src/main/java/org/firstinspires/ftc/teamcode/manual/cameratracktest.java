@@ -26,10 +26,11 @@ public class cameratracktest extends LinearOpMode {
     // For the first sanity test after the sign fix, temporarily set this to 30.0
     // and start the robot near heading = 0°. Once that converges cleanly,
     // set it back to 178 for match use.
-    final double DESIRED_HEADING       = 178;
+    final double DESIRED_HEADING       = 90
+            ;
 
     // Placeholder values — replaced after the post-fix Z-N sweep
-    final double TURN_GAIN             = 0.012;
+    final double TURN_GAIN = 0.012;
     final double TURN_DERIVATIVE_GAIN  = 0.003;
     final double TURN_INTEGRAL_GAIN    = 0.0;
     final double INTEGRAL_LIMIT        = 3.0;
