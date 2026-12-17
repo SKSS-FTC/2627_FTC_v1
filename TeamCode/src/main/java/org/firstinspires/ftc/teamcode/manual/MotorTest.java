@@ -19,7 +19,7 @@ public class MotorTest extends LinearOpMode {
         waitForStart();
 
         while (opModeIsActive()) {
-            w.setPower(-1.0);
+            w.setPower(0.7);
 
             telemetry.addData("Status", "Motor 'w' at 1.0");
             telemetry.addData("Power", "%.2f", w.getPower());
