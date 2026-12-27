@@ -19,10 +19,10 @@ public class ThreeWheelTuner extends Procedure {
     private static String leftEncoderName = "lf";
     private static String rightEncoderName = "rr";
     private static String strafeEncoderName = "lr";
-    private static String frontLeftName = "lf";
-    private static String backLeftName = "lr";
-    private static String frontRightName = "rf";
-    private static String backRightName = "rr";
+    private static String frontLeftName = "leftUp";
+    private static String backLeftName = "leftDown";
+    private static String frontRightName = "rightUp";
+    private static String backRightName = "rightDown";
 
     public ThreeWheelTuner() {
         super("Three Wheel Tuner", "Tune three odometry pods");
@@ -35,10 +35,10 @@ public class ThreeWheelTuner extends Procedure {
         Inputs.Field<String> leftEncoder = setup.s("Left Encoder Motor Name").withDefault("lf");
         Inputs.Field<String> rightEncoder = setup.s("Right Encoder Motor Name").withDefault("rr");
         Inputs.Field<String> strafeEncoder = setup.s("Strafe Encoder Motor Name").withDefault("lr");
-        Inputs.Field<String> frontLeft = setup.s("Front Left Drive Motor Name").withDefault("lf");
-        Inputs.Field<String> backLeft = setup.s("Back Left Drive Motor Name").withDefault("lr");
-        Inputs.Field<String> frontRight = setup.s("Front Right Drive Motor Name").withDefault("rf");
-        Inputs.Field<String> backRight = setup.s("Back Right Drive Motor Name").withDefault("rr");
+        Inputs.Field<String> frontLeft = setup.s("Front Left Drive Motor Name").withDefault("leftUp");
+        Inputs.Field<String> backLeft = setup.s("Back Left Drive Motor Name").withDefault("leftDown");
+        Inputs.Field<String> frontRight = setup.s("Front Right Drive Motor Name").withDefault("rightUp");
+        Inputs.Field<String> backRight = setup.s("Back Right Drive Motor Name").withDefault("rightDown");
         awaitInputs(setup);
         leftEncoderName = leftEncoder.get();
         rightEncoderName = rightEncoder.get();
